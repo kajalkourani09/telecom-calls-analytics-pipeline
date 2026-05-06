@@ -332,22 +332,6 @@ Through this project, I practiced:
 
 ---
 
-## Interview Explanation
-
-I built an end-to-end telecom analytics pipeline on Google Cloud using Python, BigQuery, and BigFrames. The project follows a Bronze-Silver-Gold architecture. The Bronze layer contains the source telecom call records. In the Silver layer, I cleaned the data by removing incomplete rows, casting columns into correct data types, and storing the result in a partitioned and clustered BigQuery table. In the Gold layer, I aggregated the cleaned data into daily KPIs grouped by date, region, and plan type. The final Gold table calculates total calls, average call duration, total call duration, average data usage, and total data usage. This Gold table is ready for dashboarding, reporting, and business analysis.
-
----
-
-## Resume Bullet Points
-
-- Built an end-to-end telecom analytics pipeline using Python, Google BigQuery, and BigFrames following Bronze-Silver-Gold architecture.
-- Cleaned and standardized telecom call records by handling missing values and converting fields into proper analytical data types.
-- Designed optimized BigQuery Silver and Gold tables using date partitioning and clustering by region and plan type.
-- Created Gold-layer business KPIs including total calls, average call duration, total duration, average data usage, and total data usage.
-- Prepared dashboard-ready telecom usage metrics for regional performance analysis, plan-level usage analysis, and business reporting.
-
----
-
 ## Future Enhancements
 
 Possible improvements for this project include:
